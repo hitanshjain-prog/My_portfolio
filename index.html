@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hitansh Jain — B.Tech CSE (AI) · Portfolio</title>
-<meta name="description" content="Portfolio of Hitansh Jain, a first-year B.Tech CSE (AI) student building small, efficient, sustainable intelligence.">
+<meta name="description" content="Portfolio of Hitansh Jain, a first-year B.Tech CSE (AI) student who has completed semester one and is building real projects.">
 <meta name="theme-color" content="#08050d">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%2308050d' stroke='%23b074ff' stroke-width='2'/%3E%3Cpath d='M9 19l7-7 7 7' fill='none' stroke='%23b074ff' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -412,9 +412,9 @@ html[data-mode="light"] .tags li{background:rgba(27,20,38,.03)}
   <div class="hero__ghost" aria-hidden="true">HJ</div>
   <div class="container hero__inner">
     <div class="hero__copy">
-      <span class="hero__note hero__fade" style="--d:.1s"><b>1ST YEAR</b>B.Tech · CSE (Artificial Intelligence)</span>
+      <span class="hero__note hero__fade" style="--d:.1s"><b style="white-space:nowrap">SEM 1 DONE</b>B.Tech · CSE (AI)</span>
       <h1 class="hero__title" id="title" aria-label="Hitansh Jain"></h1>
-      <p class="hero__lead hero__fade" style="--d:.7s">I'm a <strong>first-year engineering student</strong> learning to build <strong>small, efficient, honest AI</strong> — and a web that's light on the planet. This portfolio is the first page of that story.</p>
+      <p class="hero__lead hero__fade" style="--d:.7s">One semester down, and I'm just getting started. I've completed <strong>Linux architecture, HTML, CSS and Python</strong>, and now I'm turning those basics into <strong>real projects</strong>.</p>
       <div class="hero__cta hero__fade" style="--d:.85s">
         <span class="magnet"><a href="#work" class="btn btn--primary"><span class="btn__label">See my work <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></span>
         <span class="magnet"><a href="#contact" class="btn btn--ghost"><span class="btn__label">Say hello</span></a></span>
@@ -425,7 +425,7 @@ html[data-mode="light"] .tags li{background:rgba(27,20,38,.03)}
       <div class="hero__stage-inner" id="stageInner">
         <div class="hero__ring"></div>
         <canvas id="core" aria-label="Interactive 3D neural network sphere"></canvas>
-        <div class="chip chip--1"><div class="chip__ico" data-ic="spark"></div><div class="chip__txt"><b>1st year</b><span>B.Tech · just getting started</span></div></div>
+        <div class="chip chip--1"><div class="chip__ico" data-ic="spark"></div><div class="chip__txt"><b>Semester 1 complete</b><span>Just getting started</span></div></div>
         <div class="chip chip--2"><div class="chip__ico" data-ic="node"></div><div class="chip__txt"><b>CSE · AI</b><span>specialisation</span></div></div>
         <div class="hero__hint">Drag the sphere to spin it</div>
       </div>
@@ -443,9 +443,9 @@ html[data-mode="light"] .tags li{background:rgba(27,20,38,.03)}
       <div data-reveal>
         <span class="eyebrow">Profile</span>
         <h2 class="section__title" style="margin-bottom:28px">Rooted in code, growing fast.</h2>
-        <p class="formula__lead">I started B.Tech in <strong>Computer Science with an AI specialisation</strong>, and I want to learn by building: models that are useful, honest, and light enough to run on ordinary hardware. I care how a model <strong>behaves</strong> and how it <strong>feels to use</strong>.</p>
+        <p class="formula__lead">My first semester of <strong>Computer Science with an AI specialisation</strong> is complete. Linux showed me how a computer works underneath, HTML and CSS let me build what people see, and Python lets me make it do something useful. <strong>Next, I want to learn how software is deployed and kept running.</strong></p>
         <div class="stats">
-          <div class="stat"><div class="stat__num"><span data-count="1">0</span><small>st</small></div><span class="stat__label">year into B.Tech</span></div>
+          <div class="stat"><div class="stat__num"><span data-count="1">0</span><small>sem</small></div><span class="stat__label">completed, seven to go</span></div>
           <div class="stat"><div class="stat__num"><span data-count="4">0</span><small>yrs</small></div><span class="stat__label">roadmap to graduation</span></div>
           <div class="stat"><div class="stat__num"><span data-count="100">0</span><small>%</small></div><span class="stat__label">curiosity, no sugar</span></div>
         </div>
@@ -453,8 +453,8 @@ html[data-mode="light"] .tags li{background:rgba(27,20,38,.03)}
       <div class="lab-wrap" data-reveal style="--d:.15s">
         <div class="lab">
           <div class="lab__head">
-            <div><h3>Skills sheet</h3><p>Certificate of what I'm learning. Sample values — edit them in the DATA block.</p></div>
-            <div class="lab__stamp"><span>YEAR<b>01</b>NOW</span></div>
+            <div><h3>Skills sheet</h3><p>Where I stand after semester one. A full bar means I finished the course, not that I've stopped learning.</p></div>
+            <div class="lab__stamp"><span>SEM<b>01</b>DONE</span></div>
           </div>
           <ul class="ing" id="ing"></ul>
           <div class="lab__foot"><span>Updated <b id="today"></b> · Pune, India</span><span class="lab__barcode"></span></div>
@@ -571,15 +571,14 @@ const DATA = {
   email: 'hittu.j.j@gmail.com',                                   // SAMPLE
   socials: [['GitHub','https://github.com/hitanshjain-prog'],['LinkedIn','https://www.linkedin.com/in/hitansh-jain-2aaa92415']],   // SAMPLE
   marquee: ['Green AI','Small models','Honest data','Low-carbon web','Edge intelligence','Open tools'],
-  skills: [   // SAMPLE levels (0–100)
-    { name:'Python',          note:'learning', val:60 },
-    { name:'C / C++',         note:'basics',   val:45 },
-    { name:'HTML · CSS · JS', note:'building', val:55 },
-    { name:'Git & GitHub',    note:'basics',   val:40 },
-    { name:'Maths for AI',    note:'starting', val:30 },
-    { name:'Machine learning',note:'next up',  val:12 }
+  skills: [   // val is the stage: 100 completed, 50 practising, 0 next up
+    { name:'Linux architecture', note:'semester 1', val:100, label:'Completed' },
+    { name:'HTML',               note:'semester 1', val:100, label:'Completed' },
+    { name:'CSS',                note:'semester 1', val:100, label:'Completed' },
+    { name:'Python',             note:'semester 1', val:100, label:'Completed' },
+    { name:'Git & GitHub',       note:'used in my projects', val:50, label:'Practising' },
+    { name:'DevOps & cloud',     note:'my next goal', val:0, label:'Next up' }
   ],
-  // status is the badge on the card; links are [label, url] pairs
   projects: [
     { title:'TripFlow',  icon:'spark', status:'LIVE', blurb:'An AI booking assistant for adventure trips in India, with a 3D map of 10 destinations and a travel buddy called Bucky. Built with Team Avengers for a buildathon.', tags:['React','Supabase','Team'], links:[['Live demo','https://deploymentavengers.vercel.app'],['Code','https://github.com/hitanshjain-prog/avengersXbucketlistt']] },
     { title:'AERIS AI',  icon:'leaf', status:'LIVE', blurb:'Turns live air-quality numbers into simple daily advice for families. A workshop team project, built by prompting AI coding tools and researching local conditions.', tags:['TypeScript','GenAI','Team'], links:[['Live demo','https://aeris-ai-liard.vercel.app'],['Code','https://github.com/hitanshjain-prog/aeris-ai']] },
@@ -619,7 +618,7 @@ $('#title').innerHTML = DATA.name.map((w,li) => {
   return `<span class="line ${li?'line--accent':''}">${[...w].map((c,i)=>`<span class="c" style="--i:${off+i}">${c}</span>`).join('')}</span>`;
 }).join('');
 $('#marquee').innerHTML = [0,1].map(() => `<div class="marquee__item">${DATA.marquee.map(m=>`<span>${m}</span><i></i>`).join('')}</div>`).join('');
-$('#ing').innerHTML = DATA.skills.map((s,i) => `<li><div class="ing__row"><span>${s.name}<em>${s.note}</em></span><span class="ing__val">${s.val}%</span></div><div class="ing__bar"><i style="--w:${s.val/100};--d:${i*.08}s"></i></div></li>`).join('');
+$('#ing').innerHTML = DATA.skills.map((s,i) => `<li><div class="ing__row"><span>${s.name}<em>${s.note}</em></span><span class="ing__val">${s.label}</span></div><div class="ing__bar"><i style="--w:${s.val/100};--d:${i*.08}s"></i></div></li>`).join('');
 $('#workGrid').innerHTML = DATA.projects.map((p,i) => `
   <article class="card work" data-tilt data-reveal style="--d:${i*.1}s"><div class="card__surface"></div><div class="work__glow"></div><div class="glare"></div>
     <div class="work__body"><div class="work__top"><span class="work__n">0${i+1}</span><span class="work__badge">${p.status}</span></div>
